@@ -1,0 +1,13 @@
+//Stores all possible event statuses.
+
+const EVENT_STATUS = {
+  DRAFT: "DRAFT",
+  PENDING: "PENDING",
+  APPROVED: "APPROVED",
+  REJECTED: "REJECTED",
+  PUBLISHED: "PUBLISHED",
+  CANCELLED: "CANCELLED",
+  COMPLETED: "COMPLETED",
+};
+
+module.exports = EVENT_STATUS;
