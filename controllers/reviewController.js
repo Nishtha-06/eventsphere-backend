@@ -24,7 +24,7 @@ const createReview = async (req, res) => {
       });
     }
 
-    const Ticket = require("../models/Ticket");
+    const Ticket = require("../models/Tickets");
 
     const hasTicket = await Ticket.exists({
       event: eventId,

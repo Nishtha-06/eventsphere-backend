@@ -1,6 +1,6 @@
 // Handles checking in attendees by validating and updating their event tickets.
 
-const Ticket = require("../models/Ticket");
+const Ticket = require("../models/Tickets");
 const Organizer = require("../models/Organizer");
 const Event = require("../models/Event");
 const CheckIn = require("../models/CheckIn");

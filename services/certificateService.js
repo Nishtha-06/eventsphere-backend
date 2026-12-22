@@ -2,11 +2,11 @@
 
 const PDFDocumet = require("pdfkit")
 const Cerificate = require("../models/Certificate");
-const generateCertificateId = require("../utils/generateCertificateId");
+const crypto = require("crypto");
 
 const generateCertificate = async(event,user,ticket) => {
     try{
-         const certificateId = generateCertificateId();
+        const certificateId = crypto.randomUUID();
 
         const certificate = await Certificate.create({
         event: event._id,

@@ -1,4 +1,4 @@
-const Joi = required("joi");
+const Joi = require("joi");
 
 const createBookingSchema = Joi.object({
     event: Joi.string().required(),

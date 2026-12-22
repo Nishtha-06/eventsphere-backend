@@ -3,7 +3,7 @@
 const Joi = require('joi');
 
 const createEventSchema = Joi.object({
-    title: Joi.string().trim().trim(3).max(100).required(),
+    title: Joi.string().trim().min(3).max(100).required(),
     description: Joi.string().min(20).required(),
     category: Joi.string().required(),
     venue: Joi.string().optional(),

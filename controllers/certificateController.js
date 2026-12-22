@@ -1,7 +1,7 @@
 // Handles retrieving certificates issued to attendees and generating event certificates.
 
 const Certificate = require("../models/Certificate");
-const Ticket = require("../models/Ticket");
+const Ticket = require("../models/Tickets");
 const Event = require("../models/Event");
 const Organizer = require("../models/Organizer");
 const { generateCertificate } = require("../services/certificateService");

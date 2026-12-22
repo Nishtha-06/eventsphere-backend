@@ -1,6 +1,6 @@
 // Handles retrieving tickets belonging to the logged-in user.
 
-const Ticket = require("../models/Ticket");
+const Ticket = require("../models/Tickets");
 
 // Get all tickets of the logged-in user
 const getMyTickets = async (req, res) => {
