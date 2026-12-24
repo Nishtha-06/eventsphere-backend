@@ -93,7 +93,7 @@ const markAllNotificationsAsRead = async (req, res) => {
 const deleteNotification = async (req, res) => {
   try {
     const notification = await Notification.findOneAndDelete({
-      _id: req.params.id,
+      _id: req.params.notificationId,
       user: req.user._id,
     });
 
