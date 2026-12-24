@@ -32,7 +32,7 @@ const getMyNotifications = async (req, res) => {
 const markNotificationAsRead = async (req, res) => {
   try {
     const notification = await Notification.findOne({
-      _id: req.params.id,
+      _id: req.params.notificationId,
       user: req.user._id,
     });
 
